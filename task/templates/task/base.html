@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO LIST APP</title>
+    <link rel="stylesheet" href="{% static 'projectapp/css/bootstrap.css' %}">
+</head>
+<body>
+    <div class="container mt-5">
+        <h2 class="text-center alert alert-danger">To Do List App</h2>
+        {% block content %} {% endblock content %}
+    </div>
+    <script src="{% static 'projectapp/js/bootstrap.js' %}"></script>
+    <script src="{% static 'projectapp/js/jquery.js' %}"></script>
+    <script src="{% static 'projectapp/js/popper.js' %}"></script>
+</body>
+</html>

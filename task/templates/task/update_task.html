@@ -1,0 +1,16 @@
+{% extends "task/base.html" %}
+
+{% block content %}
+<div class="row">
+    <div class="col-sm-8 offset-2">
+        <h4 class="text-center alert alert-info">Update Tasks</h4>
+        <form action="" method="POST">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <input type="submit" class="btn btn-success"value="Update Task">
+            <a href="{% url "tasklist" %}" class="btn btn-info">Back to Home</a>
+        </form>
+    </div>
+</div>
+
+{% endblock content %}
